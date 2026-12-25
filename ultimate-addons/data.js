@@ -97,27 +97,33 @@ window.SITE = {
     {
       id: "ultimate-battlegrounds",
       name: "Ultimate BGs",
-      version: "0.2.1",
+      version: "0.2.2",
       beta: true,
       command: "/ubg",
       logo: "assets/logos/ubg.webp",
       curseforge: "https://www.curseforge.com/wow/addons/ultimate-battlegrounds",
       description: [
-        "A battleground helper for Warsong Gulch, Arathi Basin, Alterac Valley and Darkspear Islands: queue alerts, match timer and win prediction, flag and base objectives, map window, match stats, PvP gear and wallet."
+        "A battleground helper for Warsong Gulch, Arathi Basin, Alterac Valley and Darkspear Islands: queue alerts, match timer and win prediction, flag and base objectives, enemy frames, map window, match stats, PvP gear and wallet."
       ],
       requirements: ["World of Warcraft: Forever (Interface 16001)", "Works on its own", "Objective alerts read English battleground messages, so they stay quiet on other client languages."],
       features: [
         ["Queue alert", "Your queues and waiting time, and a countdown when one pops."],
         ["Match timer and win prediction", "Time to gate opening, match length, and who wins when in Arathi Basin and Darkspear Islands."],
         ["Objectives", "Alerts, flag carriers (Warsong Gulch) and capture countdowns (Arathi Basin, Alterac Valley)."],
+        ["Enemy frames", "A window next to the map panel shows the other team as raid-style boxes: class colors, health when the game shows it, greyed out when out of sight, and your target framed in white."],
+        ["Target and call out", "Click an enemy to target them, Shift + click to post their name in battleground chat, Alt + click to mark them as a healer."],
+        ["Enemy PvP ranks", "Each enemy box shows the PvP rank of players you have seen, with the rank name in the tooltip."],
+        ["Enemy window settings", "Move and resize the window. It stays closed in Alterac Valley unless you turn that on."],
         ["Match stats and score", "Your own scoreboard line and the game's battleground score."],
         ["Map window", "The small battleground map and the trackers in one panel."],
         ["PvP gear and wallet", "Gear for your class bought with honor and marks, with prices, your honor, marks and reputation."],
+        ["Exalted factions", "Optionally hide factions you are Exalted with from the reputation bars and the match summary."],
         ["Tweaks", "Automatic spirit release and automatic leaving when the match ends."],
         ["Log window", "Copyable debug output with /ubg log."]
       ],
       slides: [
         shot("ubg/ultimatebattlegrounds_banner", "Ultimate Battlegrounds overview: live panel, match summary and settings"),
+        shot("ubg/ub_enemy_frames", "Enemy frames: class colors, health bars, PvP ranks, healer marks and click to target"),
         shot("ubg/ub_queue_panel", "Queue panel with honor, marks, reputation bars and queue times"),
         shot("ubg/ub_warsong_gulch", "Warsong Gulch flag carriers and match summary"),
         shot("ubg/ub_arathi_basin", "Arathi Basin base ownership and match summary"),
